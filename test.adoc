@@ -1,6 +1,6 @@
 = Safi / Moris Engineering conference: Minutes of Meeting
 Martin Gyurkó <martin.gyurko@ge.com>
-v1.0, 2017.03.16: First
+v1.0, {docdate}: First
 :toc:
 :toclevels: 3
 
